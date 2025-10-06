@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trung Thu Vui Vẻ - Thảo Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="background">
+            <video id="bgVideo" autoplay loop muted playsinline>
+                <source src="background.mp4" type="video/mp4">
+                <img src="https://images.pexels.com/photos/31108471/pexels-photo-31108471.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080" alt="Fallback">
+            </video>
+            <div class="overlay"></div>
+        </div>
+        <audio id="bgMusic" loop>
+            <source src="music.mp3" type="audio/mpeg">
+        </audio>
+        <button id="playMusic" class="play-btn">🎵 Chạm để nghe nhạc Trung Thu</button>
+        <div id="greeting" class="greeting">
+            <h1>Chúc Thảo Trung Thu vui vẻ, luôn cười nhiều và nhận được thật nhiều yêu thương 💛✨</h1>
+            <p>Trung Thu vui vẻ Thảo ơi! 🌕🪔</p>
+        </div>
+        <div id="fireworks" class="fireworks"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
